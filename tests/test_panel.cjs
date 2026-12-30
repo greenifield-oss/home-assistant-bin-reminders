@@ -7,6 +7,8 @@ const state={bin_reminders_marker:true,mode:'manual',council:'Example council',c
 panel.hass={states:{'sensor.test':{attributes:state}},callService(){}};
 assert.match(panel.shadowRoot.innerHTML,/Include Pink garden bin/);
 assert.match(panel.shadowRoot.innerHTML,/Manual/);
+assert.match(panel.shadowRoot.innerHTML,/days · Blue/);
+state.calendar_health={no_future_dates:['blue']};panel.hass=panel.hass;assert.match(panel.shadowRoot.innerHTML,/No future dates: blue/);
 assert.match(panel.shadowRoot.innerHTML,/What goes in blue bin/);
 assert.doesNotMatch(panel.shadowRoot.innerHTML,/What goes in pink bin/);
 panel.dialog='blue';panel.render();assert.match(panel.shadowRoot.innerHTML,/Newspapers/);assert.match(panel.shadowRoot.innerHTML,/https:\/\/example.org\/recycling/);

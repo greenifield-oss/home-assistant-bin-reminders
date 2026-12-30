@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Bin Reminders setup",
-        "description": "Select automatic (configure Waste Collection Schedule and your own council/property first) or manual dates. Enter dates as YYYY-MM-DD,blue,brown, one line per date. Choose a person and Companion App notify.mobile_app_* action for each recipient. Your details stay in Home Assistant.",
+        "description": "Choose automatic calendars (Waste Collection Schedule, UK Bin Collection Data or another calendar integration configured first) or manual dates. Enter dates as YYYY-MM-DD,blue,brown, one line per date. Choose a person and Companion App notify.mobile_app_* action for each recipient. Your details stay in Home Assistant.",
         "data": {
           "source_mode": "Collection source",
           "council_name": "Council name",
@@ -49,7 +49,7 @@
     "step": {
       "init": {
         "title": "Bin Reminders settings",
-        "description": "Change council, source, manual dates or residents. Change green bin availability on days without outstanding tasks.",
+        "description": "Change council, source, manual dates or residents. Automatic mode supports Waste Collection Schedule, UK Bin Collection Data and other calendar providers. Change optional garden-bin availability on the dashboard when no task is outstanding.",
         "data": {
           "source_mode": "Collection source",
           "council_name": "Council name",

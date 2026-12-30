@@ -10,7 +10,7 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 from homeassistant.exceptions import HomeAssistantError
 from .const import DOMAIN, COLORS, PANEL_PATH, VERSION
-from .model import parse_manual_dates, record_close, prepare, mark_out
+from .model import parse_manual_dates, record_close, prepare, mark_out, calendar_health
 from .profiles import profile_for
 
 _LOGGER = logging.getLogger(__name__)
@@ -31,6 +31,7 @@ class BinController:
         self.plan=parse_manual_dates(self.config.get("manual_dates",""))
         self.live={c:[] for c in COLORS}
         self.errors=[]
+        self.health={}
         self.profile=profile_for(self.config.get("council_name",""))
         self.state={"target_date":"","due":[],"remaining":[],"missed":[],"closed_date":"","history":[],"garden_enabled":False}
         self.store=Store(hass,1,f"{DOMAIN}.{entry.entry_id}")
@@ -56,7 +57,7 @@ class BinController:
             "guide_profile":self.profile,"colours":self.colours,"enabled":self.enabled,"garden_colour":self.garden,
             "garden_enabled":self.state.get("garden_enabled",False),"target_date":self.state["target_date"],
             "due":self.state["due"],"remaining":self.state["remaining"],"missed":self.state["missed"],"closed_date":self.state["closed_date"],
-            "history":self.state["history"][-104:],"live":self.live,"plan":self.plan,"errors":self.errors,
+            "history":self.state["history"][-104:],"live":self.live,"plan":self.plan,"errors":self.errors,"calendar_health":self.health,
             "timezone":self.hass.config.time_zone,
         }
 
@@ -159,6 +160,7 @@ class BinController:
             else:
                 source=self.plan
                 self.errors=[]
+            self.health=calendar_health(source,self.enabled,self.errors,now)
             changed=prepare(self.state,now,source,self.enabled) or changed
             if changed:
                 await self.store.async_save(self.state)

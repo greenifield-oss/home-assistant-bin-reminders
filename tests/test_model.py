@@ -46,4 +46,9 @@ class Tests(unittest.TestCase):
         self.assertTrue(m.prepare(s,datetime(2027,1,5,18),p,["blue","brown"]))
         self.assertEqual(s["remaining"],["brown"])
 
+    def test_calendar_health_distinguishes_missing_and_distant(self):
+        now=datetime(2027,1,5,12)
+        health=m.calendar_health({"blue":["2027-01-06"],"brown":["2027-02-10"],"black":["2027-01-01"]},["blue","brown","black","pink"],["pink"],now)
+        self.assertEqual(health,{"unavailable":["pink"],"no_future_dates":["black"],"beyond_21_days":["brown"]})
+
 if __name__=="__main__":unittest.main()

@@ -18,7 +18,7 @@ This is a HACS custom repository, not yet an approved entry in the default HACS 
 
 ## Choose a source
 
-- **Automatic:** install/configure [Waste Collection Schedule](https://github.com/mampfes/hacs_waste_collection_schedule) or another calendar integration first. Choose your council and property in that integration, and expose a calendar entity for each bin colour. In Bin Reminders select your council and assign each calendar to its corresponding bin. Dates are retrieved directly from your calendar entities. Optional manually entered dates are displayed as planned, not used to send reminders when the automatic source is unavailable.
+- **Automatic:** install/configure [Waste Collection Schedule](https://github.com/mampfes/hacs_waste_collection_schedule), [UK Bin Collection Data](https://github.com/robbrad/UKBinCollectionData), or another calendar integration first. Choose your council and property in that integration, and expose a calendar entity for each bin colour. In Bin Reminders select your council and assign each calendar to its corresponding bin. Dates are retrieved directly from your calendar entities. UK Bin Collection Data exposes a separate calendar per returned waste type and currently supplies the next known collection date; assign each to the correct local bin colour. Optional manually entered dates are displayed as planned, not used to send reminders when the automatic source is unavailable.
 - **Manual:** no council integration required. Enter exact collection dates, one per line, as `YYYY-MM-DD, colour` (e.g. `2027-01-06, blue`). Multiple colours can share a date. Change dates from the integration's Configure menu.
 
 Select the bins in your household and the colour of the optional garden bin, or choose none. Garden-bin reminders are off until enabled from the panel. Select up to three Home Assistant person entities and their corresponding Companion App notify actions (e.g. `notify.mobile_app_example_phone`). Use actual services listed in Developer tools → Actions.
@@ -30,6 +30,7 @@ Select the bins in your household and the colour of the optional garden bin, or 
 - Marking one bin out clears only its notification for the household; remaining bins stay pending.
 - At the cutoff, the result is recorded as Out or Missed. Past collections cannot be checked off.
 - iOS can expire Live Activities after eight hours; an ordinary actionable evening notification is a fallback, not a guarantee of uninterrupted OS-level display.
+- A next-collection countdown and per-bin calendar-health hints make missing dates visible. A date over 21 days away may be normal for seasonal services; check only if unexpected. A successful calendar read does not prove the upstream council feed is fresh.
 - The timeline distinguishes verified calendar dates from manually planned dates. It shows only dates actually supplied by the selected source; a council feed that exposes only the next collection cannot provide a verified full-year schedule.
 - Tap a bin icon for its guidance. Council rules vary. The icon examples are illustrative; use the official council guidance for definitive accepted materials.
 
@@ -40,6 +41,10 @@ The generated directory uses the [ONS local authority districts dataset](https:/
 Stockport, Manchester, Bury and Salford have initial council-specific colour profiles. For other councils, choose colours manually and provide their official recycling guidance link. The [Recycle Now locator](https://www.recyclenow.com/recycling-locator) is a postcode-based fallback. There is no verified licensed national bulk dataset of all kerbside material rules in this release.
 
 No household address, account credentials or phone identifiers are part of the published package. The integration reads local Home Assistant entities; any council lookup or external connection belongs to the separately configured source integration.
+
+## Related projects
+
+[Bin Day](https://github.com/danish-din/bin-day-card) offers a compact sensor-based dashboard card. Its useful countdown and feed-health ideas informed these improvements; this project uses its own code and focuses on a shared presence-aware checklist.
 
 ## Development
 

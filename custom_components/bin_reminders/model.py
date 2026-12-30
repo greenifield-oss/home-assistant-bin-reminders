@@ -85,3 +85,18 @@ def mark_out(state: dict, now: datetime, colour: str) -> bool:
         return False
     state["remaining"] = updated
     return True
+
+def calendar_health(source: dict[str,list[str]], enabled: list[str], unavailable: list[str], now: datetime) -> dict:
+    """Report observable dates only, not the upstream provider's freshness."""
+    today = now.date()
+    end = today + timedelta(days=21)
+    missing, distant = [], []
+    for colour in enabled:
+        if colour in unavailable:
+            continue
+        future = [date.fromisoformat(d) for d in source.get(colour, []) if d >= today.isoformat()]
+        if not future:
+            missing.append(colour)
+        elif min(future) > end:
+            distant.append(colour)
+    return {"unavailable": list(unavailable), "no_future_dates": missing, "beyond_21_days": distant}
