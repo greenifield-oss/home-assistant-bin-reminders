@@ -4,17 +4,24 @@ A colour-coded household bin checklist with presence-aware mobile reminders, an 
 
 **Early beta:** the scheduling model has automated tests, but this release has not yet been installed and validated on a clean Home Assistant instance. Install alongside existing automations only for testing; avoid configuring two sets of notifications for the same collection.
 
-## Install via HACS
+## Install via Home Assistant Marketplace
 
-1. Open HACS, then its three-dot menu → **Custom repositories**.
-2. Paste the URL of this GitHub repository, select **Integration**, and add it.
-3. Open **Bin Reminders**, choose Download (enable pre-releases if required), and restart Home Assistant.
-4. Go to **Settings → Devices & services → Add integration → Bin Reminders**.
-5. Follow the configuration form. A new **Bin Reminders** sidebar panel is available after setup.
+[![Open Bin Reminders in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=greenifield-oss&repository=home-assistant-bin-reminders&category=integration)
+
+Home Assistant 2026.11 and later:
+
+1. Open **Settings → Marketplace → Add from link** (top-right).
+2. Enter `https://github.com/greenifield-oss/home-assistant-bin-reminders` and select **Add**. If asked, connect GitHub and choose **Integration** as the type.
+3. Open **Bin Reminders** from the list and select **Install**. This is a beta release: if necessary, select the repository's version menu or enable its Pre-release entity and switch in Settings → Devices & services → Marketplace. Restart only if Home Assistant asks.
+4. Configure a calendar provider first if using automatic dates (see below).
+5. If the integration setup does not open automatically, go to **Settings → Devices & services → Add integration → Bin Reminders**.
+6. Follow the configuration form. A new **Bin Reminders** sidebar panel appears after setup.
+
+On earlier Home Assistant versions (2026.7–2026.10), use **HACS → Custom repositories**, paste the same URL, select Integration, and download the beta. Restart and add the integration under Devices & services.
 
 Requires Home Assistant Core 2026.7 or newer and the Companion App with notification permissions. iOS Live Activities require iOS 17.2 or newer; Android Live Updates require a compatible device and Android version.
 
-This is a HACS custom repository, not yet an approved entry in the default HACS directory.
+This is a custom repository, not yet listed in the default Marketplace catalogue. See the [official Marketplace instructions](https://www.home-assistant.io/integrations/marketplace/#custom-repositories).
 
 ## Choose a source
 
