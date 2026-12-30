@@ -1,45 +1,91 @@
 {
+  "title": "Bin Reminders",
   "config": {
     "step": {
       "user": {
-        "title": "Bin Reminders setup",
-        "description": "Choose automatic calendars (Waste Collection Schedule, UK Bin Collection Data or another calendar integration configured first) or manual dates. Enter dates as YYYY-MM-DD,blue,brown, one line per date. Choose a person and Companion App notify.mobile_app_* action for each recipient. Your details stay in Home Assistant.",
+        "title": "Choose your council and collection source",
+        "description": "Start with your council. Automatic mode uses a council collection provider; manual mode works independently.",
         "data": {
-          "source_mode": "Collection source",
-          "council_name": "Council name",
-          "guide_url": "Official HTTPS recycling guidance URL",
-          "manual_dates": "Manual dates or printed plan (optional for automatic source)",
-          "calendar_black": "Black calendar",
-          "calendar_blue": "Blue calendar",
-          "calendar_brown": "Brown calendar",
-          "calendar_green": "Green calendar (optional)",
-          "person_one": "Resident 1",
-          "notify_one": "Resident 1 mobile notification action",
-          "person_two": "Resident 2",
-          "notify_two": "Resident 2 mobile notification action",
-          "person_three": "Resident 3",
-          "notify_three": "Resident 3 mobile notification action",
-          "enabled_bins": "Bin colours present at your home",
-          "garden_colour": "Optional garden-waste bin colour (or none)",
-          "calendar_grey": "Grey calendar (if selected)",
-          "calendar_pink": "Pink calendar (if selected)",
-          "calendar_red": "Red calendar (if selected)",
-          "calendar_yellow": "Yellow calendar (if selected)",
-          "calendar_purple": "Purple calendar (if selected)",
-          "calendar_orange": "Orange calendar (if selected)",
-          "calendar_white": "White calendar (if selected)"
+          "council_name": "Council",
+          "source_mode": "Collection dates"
+        }
+      },
+      "provider": {
+        "title": "Connect collection dates for {council}",
+        "description": "Look up your property using [the council collection page]({lookup}). To get automatic dates, install and configure [Waste Collection Schedule]({wcs}) or [UK Bin Collection Data]({ukbcd}) in Home Assistant, in another tab. Suggested provider name: {candidate}. Follow its setup for your address. If it asks for the address-specific collection link, use the council lookup above, copy the resulting page URL, and paste it into the provider’s setup. Then return here to check for calendars. If the council isn't supported, use manual dates.",
+        "data": {
+          "provider_action": "How would you like to continue?"
+        }
+      },
+      "bins": {
+        "title": "Which bins do you have?",
+        "description": "Choose your actual bin colours for {council}. [Check your collection dates and council information]({lookup}). You can optionally paste your council’s official recycling guidance URL, rather than the address-specific page.",
+        "data": {
+          "enabled_bins": "Bins at your property",
+          "guide_url": "Council recycling guide link (optional)"
+        }
+      },
+      "garden": {
+        "title": "Optional garden-waste collection",
+        "description": "Select the bin that should have an optional on/off switch, or choose none. The garden reminder starts disabled until enabled on the dashboard.",
+        "data": {
+          "garden_colour": "Optional garden bin"
+        }
+      },
+      "calendars": {
+        "title": "Match the collection calendars",
+        "description": "We found Home Assistant calendars. Unambiguous colour matches are preselected. Confirm the correct calendar for each bin; [check your local calendar]({lookup}) if uncertain. Optionally enter published future dates below (one line per date, e.g. 2027-01-06,blue,brown); the automatic feed still takes priority.",
+        "data": {
+          "calendar_black": "Black bin collection",
+          "calendar_blue": "Blue bin collection",
+          "calendar_brown": "Brown bin collection",
+          "calendar_green": "Green bin collection",
+          "calendar_grey": "Grey bin collection",
+          "calendar_pink": "Pink bin collection",
+          "calendar_red": "Red bin collection",
+          "calendar_yellow": "Yellow bin collection",
+          "calendar_purple": "Purple bin collection",
+          "calendar_orange": "Orange bin collection",
+          "calendar_white": "White bin collection",
+          "manual_dates": "Printed future dates (optional)"
+        }
+      },
+      "manual": {
+        "title": "Enter your collection schedule",
+        "description": "[Get dates from your council]({lookup}). Enter one line per collection date, e.g. 2027-01-06,blue,brown. Include holiday changes exactly as published.",
+        "data": {
+          "manual_dates": "Collection dates"
+        }
+      },
+      "reminders": {
+        "title": "Who should get reminders?",
+        "description": "Home Assistant has {person_count} people and {phone_count} mobile notification devices. Choose how many residents receive reminders when they are home, or use the shared dashboard without phone reminders. You can change this later.",
+        "data": {
+          "resident_count": "Number of people"
+        }
+      },
+      "residents": {
+        "title": "Match people to their phones",
+        "description": "Choose a person and their phone from the lists. No service names or other technical details required.",
+        "data": {
+          "person_one": "Person 1",
+          "person_two": "Person 2",
+          "person_three": "Person 3",
+          "notify_one": "Phone 1",
+          "notify_two": "Phone 2",
+          "notify_three": "Phone 3"
         }
       }
     },
     "error": {
-      "invalid_dates": "Use YYYY-MM-DD,colour[,colour], one line per date.",
-      "missing_dates": "Manual mode needs at least one date.",
-      "required": "This field is required.",
-      "invalid_url": "Use a valid HTTPS council URL.",
-      "invalid_calendar": "Select a different existing calendar for this bin.",
-      "invalid_person": "Select a different existing person.",
-      "invalid_notify": "Enter a distinct existing notify.mobile_app_* action.",
-      "invalid_garden": "Select a colour included in your household bins, or none."
+      "required": "Choose at least one option.",
+      "invalid_url": "Enter a valid HTTPS link, or leave this blank.",
+      "invalid_dates": "Use YYYY-MM-DD,colour[,colour], one date per line.",
+      "missing_dates": "Enter at least one date for a selected bin.",
+      "invalid_calendar": "Choose a different calendar for each bin.",
+      "invalid_person": "Choose a different person for each resident.",
+      "invalid_notify": "Choose a different phone for each resident.",
+      "no_calendar": "No council collection calendars found yet. Configure a provider in another tab and try again, or use manual dates."
     },
     "abort": {
       "already_configured": "Bin Reminders is already configured."
@@ -48,44 +94,89 @@
   "options": {
     "step": {
       "init": {
-        "title": "Bin Reminders settings",
-        "description": "Change council, source, manual dates or residents. Automatic mode supports Waste Collection Schedule, UK Bin Collection Data and other calendar providers. Change optional garden-bin availability on the dashboard when no task is outstanding.",
+        "title": "Choose your council and collection source",
+        "description": "Start with your council. Automatic mode uses a council collection provider; manual mode works independently.",
         "data": {
-          "source_mode": "Collection source",
-          "council_name": "Council name",
-          "guide_url": "Official HTTPS recycling guidance URL",
-          "manual_dates": "Manual dates / printed plan",
-          "calendar_black": "Black calendar",
-          "calendar_blue": "Blue calendar",
-          "calendar_brown": "Brown calendar",
-          "calendar_green": "Green calendar",
-          "person_one": "Resident 1",
-          "notify_one": "Resident 1 notify action",
-          "person_two": "Resident 2",
-          "notify_two": "Resident 2 notify action",
-          "person_three": "Resident 3",
-          "notify_three": "Resident 3 notify action",
-          "enabled_bins": "Bin colours present at your home",
-          "garden_colour": "Optional garden-waste bin colour (or none)",
-          "calendar_grey": "Grey calendar (if selected)",
-          "calendar_pink": "Pink calendar (if selected)",
-          "calendar_red": "Red calendar (if selected)",
-          "calendar_yellow": "Yellow calendar (if selected)",
-          "calendar_purple": "Purple calendar (if selected)",
-          "calendar_orange": "Orange calendar (if selected)",
-          "calendar_white": "White calendar (if selected)"
+          "council_name": "Council",
+          "source_mode": "Collection dates"
+        }
+      },
+      "provider": {
+        "title": "Connect collection dates for {council}",
+        "description": "Look up your property using [the council collection page]({lookup}). To get automatic dates, install and configure [Waste Collection Schedule]({wcs}) or [UK Bin Collection Data]({ukbcd}) in Home Assistant, in another tab. Suggested provider name: {candidate}. Follow its setup for your address. If it asks for the address-specific collection link, use the council lookup above, copy the resulting page URL, and paste it into the provider’s setup. Then return here to check for calendars. If the council isn't supported, use manual dates.",
+        "data": {
+          "provider_action": "How would you like to continue?"
+        }
+      },
+      "bins": {
+        "title": "Which bins do you have?",
+        "description": "Choose your actual bin colours for {council}. [Check your collection dates and council information]({lookup}). You can optionally paste your council’s official recycling guidance URL, rather than the address-specific page.",
+        "data": {
+          "enabled_bins": "Bins at your property",
+          "guide_url": "Council recycling guide link (optional)"
+        }
+      },
+      "garden": {
+        "title": "Optional garden-waste collection",
+        "description": "Select the bin that should have an optional on/off switch, or choose none. The garden reminder starts disabled until enabled on the dashboard.",
+        "data": {
+          "garden_colour": "Optional garden bin"
+        }
+      },
+      "calendars": {
+        "title": "Match the collection calendars",
+        "description": "We found Home Assistant calendars. Unambiguous colour matches are preselected. Confirm the correct calendar for each bin; [check your local calendar]({lookup}) if uncertain. Optionally enter published future dates below (one line per date, e.g. 2027-01-06,blue,brown); the automatic feed still takes priority.",
+        "data": {
+          "calendar_black": "Black bin collection",
+          "calendar_blue": "Blue bin collection",
+          "calendar_brown": "Brown bin collection",
+          "calendar_green": "Green bin collection",
+          "calendar_grey": "Grey bin collection",
+          "calendar_pink": "Pink bin collection",
+          "calendar_red": "Red bin collection",
+          "calendar_yellow": "Yellow bin collection",
+          "calendar_purple": "Purple bin collection",
+          "calendar_orange": "Orange bin collection",
+          "calendar_white": "White bin collection",
+          "manual_dates": "Printed future dates (optional)"
+        }
+      },
+      "manual": {
+        "title": "Enter your collection schedule",
+        "description": "[Get dates from your council]({lookup}). Enter one line per collection date, e.g. 2027-01-06,blue,brown. Include holiday changes exactly as published.",
+        "data": {
+          "manual_dates": "Collection dates"
+        }
+      },
+      "reminders": {
+        "title": "Who should get reminders?",
+        "description": "Home Assistant has {person_count} people and {phone_count} mobile notification devices. Choose how many residents receive reminders when they are home, or use the shared dashboard without phone reminders. You can change this later.",
+        "data": {
+          "resident_count": "Number of people"
+        }
+      },
+      "residents": {
+        "title": "Match people to their phones",
+        "description": "Choose a person and their phone from the lists. No service names or other technical details required.",
+        "data": {
+          "person_one": "Person 1",
+          "person_two": "Person 2",
+          "person_three": "Person 3",
+          "notify_one": "Phone 1",
+          "notify_two": "Phone 2",
+          "notify_three": "Phone 3"
         }
       }
     },
     "error": {
-      "invalid_dates": "Use YYYY-MM-DD,colour[,colour].",
-      "missing_dates": "Manual mode needs dates.",
-      "required": "Required.",
-      "invalid_url": "Use HTTPS.",
-      "invalid_calendar": "Select a distinct existing calendar.",
-      "invalid_person": "Select a distinct existing person.",
-      "invalid_notify": "Use a distinct existing notify.mobile_app_* action.",
-      "invalid_garden": "Select a colour included in your household bins, or none."
+      "required": "Choose at least one option.",
+      "invalid_url": "Enter a valid HTTPS link, or leave this blank.",
+      "invalid_dates": "Use YYYY-MM-DD,colour[,colour], one date per line.",
+      "missing_dates": "Enter at least one date for a selected bin.",
+      "invalid_calendar": "Choose a different calendar for each bin.",
+      "invalid_person": "Choose a different person for each resident.",
+      "invalid_notify": "Choose a different phone for each resident.",
+      "no_calendar": "No council collection calendars found yet. Configure a provider in another tab and try again, or use manual dates."
     }
   }
 }
