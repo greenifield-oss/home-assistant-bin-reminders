@@ -1,0 +1,91 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bin Reminders setup",
+        "description": "Select automatic (configure Waste Collection Schedule and your own council/property first) or manual dates. Enter dates as YYYY-MM-DD,blue,brown, one line per date. Choose a person and Companion App notify.mobile_app_* action for each recipient. Your details stay in Home Assistant.",
+        "data": {
+          "source_mode": "Collection source",
+          "council_name": "Council name",
+          "guide_url": "Official HTTPS recycling guidance URL",
+          "manual_dates": "Manual dates or printed plan (optional for automatic source)",
+          "calendar_black": "Black calendar",
+          "calendar_blue": "Blue calendar",
+          "calendar_brown": "Brown calendar",
+          "calendar_green": "Green calendar (optional)",
+          "person_one": "Resident 1",
+          "notify_one": "Resident 1 mobile notification action",
+          "person_two": "Resident 2",
+          "notify_two": "Resident 2 mobile notification action",
+          "person_three": "Resident 3",
+          "notify_three": "Resident 3 mobile notification action",
+          "enabled_bins": "Bin colours present at your home",
+          "garden_colour": "Optional garden-waste bin colour (or none)",
+          "calendar_grey": "Grey calendar (if selected)",
+          "calendar_pink": "Pink calendar (if selected)",
+          "calendar_red": "Red calendar (if selected)",
+          "calendar_yellow": "Yellow calendar (if selected)",
+          "calendar_purple": "Purple calendar (if selected)",
+          "calendar_orange": "Orange calendar (if selected)",
+          "calendar_white": "White calendar (if selected)"
+        }
+      }
+    },
+    "error": {
+      "invalid_dates": "Use YYYY-MM-DD,colour[,colour], one line per date.",
+      "missing_dates": "Manual mode needs at least one date.",
+      "required": "This field is required.",
+      "invalid_url": "Use a valid HTTPS council URL.",
+      "invalid_calendar": "Select a different existing calendar for this bin.",
+      "invalid_person": "Select a different existing person.",
+      "invalid_notify": "Enter a distinct existing notify.mobile_app_* action.",
+      "invalid_garden": "Select a colour included in your household bins, or none."
+    },
+    "abort": {
+      "already_configured": "Bin Reminders is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bin Reminders settings",
+        "description": "Change council, source, manual dates or residents. Change green bin availability on days without outstanding tasks.",
+        "data": {
+          "source_mode": "Collection source",
+          "council_name": "Council name",
+          "guide_url": "Official HTTPS recycling guidance URL",
+          "manual_dates": "Manual dates / printed plan",
+          "calendar_black": "Black calendar",
+          "calendar_blue": "Blue calendar",
+          "calendar_brown": "Brown calendar",
+          "calendar_green": "Green calendar",
+          "person_one": "Resident 1",
+          "notify_one": "Resident 1 notify action",
+          "person_two": "Resident 2",
+          "notify_two": "Resident 2 notify action",
+          "person_three": "Resident 3",
+          "notify_three": "Resident 3 notify action",
+          "enabled_bins": "Bin colours present at your home",
+          "garden_colour": "Optional garden-waste bin colour (or none)",
+          "calendar_grey": "Grey calendar (if selected)",
+          "calendar_pink": "Pink calendar (if selected)",
+          "calendar_red": "Red calendar (if selected)",
+          "calendar_yellow": "Yellow calendar (if selected)",
+          "calendar_purple": "Purple calendar (if selected)",
+          "calendar_orange": "Orange calendar (if selected)",
+          "calendar_white": "White calendar (if selected)"
+        }
+      }
+    },
+    "error": {
+      "invalid_dates": "Use YYYY-MM-DD,colour[,colour].",
+      "missing_dates": "Manual mode needs dates.",
+      "required": "Required.",
+      "invalid_url": "Use HTTPS.",
+      "invalid_calendar": "Select a distinct existing calendar.",
+      "invalid_person": "Select a distinct existing person.",
+      "invalid_notify": "Use a distinct existing notify.mobile_app_* action.",
+      "invalid_garden": "Select a colour included in your household bins, or none."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+mark_out:
+  name: Mark bin out
+  description: Mark a due bin out before the 05:00 cutoff.
+  fields:
+    colour:
+      name: Colour
+      required: true
+      selector:
+        select:
+          options: [black, blue, brown, green, grey, pink, red, yellow, purple, orange, white, all]
+set_garden:
+  name: Include garden bin
+  description: Enable or disable the configured optional garden bin.
+  fields:
+    enabled:
+      name: Included
+      required: true
+      selector:
+        boolean:

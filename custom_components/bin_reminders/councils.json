@@ -1,0 +1,2802 @@
+{
+  "sources": {
+    "authority_names": "ONS Local Authority Districts names and codes; Open Government Licence v3.0 unless otherwise stated",
+    "ons_layer": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2026_UK_NC/FeatureServer/0",
+    "provider_directory": "Waste Collection Schedule UK provider listing",
+    "provider_url": "https://raw.githubusercontent.com/mampfes/hacs_waste_collection_schedule/master/info.md"
+  },
+  "authorities": [
+    {
+      "code": "S12000033",
+      "name": "Aberdeen City",
+      "schedule_provider_candidates": [
+        "Aberdeen City Council"
+      ]
+    },
+    {
+      "code": "S12000034",
+      "name": "Aberdeenshire",
+      "schedule_provider_candidates": [
+        "Aberdeenshire Council"
+      ]
+    },
+    {
+      "code": "E07000223",
+      "name": "Adur",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000032",
+      "name": "Amber Valley",
+      "schedule_provider_candidates": [
+        "Amber Valley Borough Council"
+      ]
+    },
+    {
+      "code": "S12000041",
+      "name": "Angus",
+      "schedule_provider_candidates": [
+        "Angus Council"
+      ]
+    },
+    {
+      "code": "N09000001",
+      "name": "Antrim and Newtownabbey",
+      "schedule_provider_candidates": [
+        "Antrim and Newtownabbey"
+      ]
+    },
+    {
+      "code": "N09000011",
+      "name": "Ards and North Down",
+      "schedule_provider_candidates": [
+        "Ards and North Down Borough Council"
+      ]
+    },
+    {
+      "code": "S12000035",
+      "name": "Argyll and Bute",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "N09000002",
+      "name": "Armagh City, Banbridge and Craigavon",
+      "schedule_provider_candidates": [
+        "Armagh City Banbridge & Craigavon"
+      ]
+    },
+    {
+      "code": "E07000224",
+      "name": "Arun",
+      "schedule_provider_candidates": [
+        "Arun District Council"
+      ]
+    },
+    {
+      "code": "E07000170",
+      "name": "Ashfield",
+      "schedule_provider_candidates": [
+        "Ashfield District Council"
+      ]
+    },
+    {
+      "code": "E07000105",
+      "name": "Ashford",
+      "schedule_provider_candidates": [
+        "Ashford Borough Council"
+      ]
+    },
+    {
+      "code": "E07000200",
+      "name": "Babergh",
+      "schedule_provider_candidates": [
+        "Babergh District Council"
+      ]
+    },
+    {
+      "code": "E09000002",
+      "name": "Barking and Dagenham",
+      "schedule_provider_candidates": [
+        "London Borough of Barking and Dagenham"
+      ]
+    },
+    {
+      "code": "E09000003",
+      "name": "Barnet",
+      "schedule_provider_candidates": [
+        "London Borough of Barnet"
+      ]
+    },
+    {
+      "code": "E08000038",
+      "name": "Barnsley",
+      "schedule_provider_candidates": [
+        "Barnsley Metropolitan Borough Council"
+      ]
+    },
+    {
+      "code": "E07000066",
+      "name": "Basildon",
+      "schedule_provider_candidates": [
+        "Basildon Council"
+      ]
+    },
+    {
+      "code": "E07000084",
+      "name": "Basingstoke and Deane",
+      "schedule_provider_candidates": [
+        "Basingstoke and Deane Borough Council"
+      ]
+    },
+    {
+      "code": "E07000171",
+      "name": "Bassetlaw",
+      "schedule_provider_candidates": [
+        "Bassetlaw District Council"
+      ]
+    },
+    {
+      "code": "E06000022",
+      "name": "Bath and North East Somerset",
+      "schedule_provider_candidates": [
+        "Bath & North East Somerset Council"
+      ]
+    },
+    {
+      "code": "E06000055",
+      "name": "Bedford",
+      "schedule_provider_candidates": [
+        "Bedford Borough Council"
+      ]
+    },
+    {
+      "code": "N09000003",
+      "name": "Belfast",
+      "schedule_provider_candidates": [
+        "Belfast City Council"
+      ]
+    },
+    {
+      "code": "E09000004",
+      "name": "Bexley",
+      "schedule_provider_candidates": [
+        "London Borough of Bexley"
+      ]
+    },
+    {
+      "code": "E08000025",
+      "name": "Birmingham",
+      "schedule_provider_candidates": [
+        "Birmingham City Council"
+      ]
+    },
+    {
+      "code": "E07000129",
+      "name": "Blaby",
+      "schedule_provider_candidates": [
+        "Blaby District Council"
+      ]
+    },
+    {
+      "code": "E06000008",
+      "name": "Blackburn with Darwen",
+      "schedule_provider_candidates": [
+        "Blackburn with Darwen Borough Council"
+      ]
+    },
+    {
+      "code": "E06000009",
+      "name": "Blackpool",
+      "schedule_provider_candidates": [
+        "Blackpool Council"
+      ]
+    },
+    {
+      "code": "W06000019",
+      "name": "Blaenau Gwent",
+      "schedule_provider_candidates": [
+        "Blaenau Gwent County Borough Council"
+      ]
+    },
+    {
+      "code": "E07000033",
+      "name": "Bolsover",
+      "schedule_provider_candidates": [
+        "Bolsover District Council"
+      ]
+    },
+    {
+      "code": "E08000001",
+      "name": "Bolton",
+      "schedule_provider_candidates": [
+        "Bolton Council"
+      ]
+    },
+    {
+      "code": "E07000136",
+      "name": "Boston",
+      "schedule_provider_candidates": [
+        "Boston Borough Council"
+      ]
+    },
+    {
+      "code": "E06000058",
+      "name": "Bournemouth, Christchurch and Poole",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000036",
+      "name": "Bracknell Forest",
+      "schedule_provider_candidates": [
+        "Bracknell Forest Council"
+      ]
+    },
+    {
+      "code": "E08000032",
+      "name": "Bradford",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000067",
+      "name": "Braintree",
+      "schedule_provider_candidates": [
+        "Braintree District Council"
+      ]
+    },
+    {
+      "code": "E07000143",
+      "name": "Breckland",
+      "schedule_provider_candidates": [
+        "Breckland Council"
+      ]
+    },
+    {
+      "code": "E09000005",
+      "name": "Brent",
+      "schedule_provider_candidates": [
+        "Brent Council"
+      ]
+    },
+    {
+      "code": "E07000068",
+      "name": "Brentwood",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "W06000013",
+      "name": "Bridgend",
+      "schedule_provider_candidates": [
+        "Bridgend County Borough Council"
+      ]
+    },
+    {
+      "code": "E06000043",
+      "name": "Brighton and Hove",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000023",
+      "name": "Bristol, City of",
+      "schedule_provider_candidates": [
+        "Bristol City Council"
+      ]
+    },
+    {
+      "code": "E07000144",
+      "name": "Broadland",
+      "schedule_provider_candidates": [
+        "Broadland District Council"
+      ]
+    },
+    {
+      "code": "E09000006",
+      "name": "Bromley",
+      "schedule_provider_candidates": [
+        "London Borough of Bromley"
+      ]
+    },
+    {
+      "code": "E07000234",
+      "name": "Bromsgrove",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000095",
+      "name": "Broxbourne",
+      "schedule_provider_candidates": [
+        "Borough of Broxbourne Council"
+      ]
+    },
+    {
+      "code": "E07000172",
+      "name": "Broxtowe",
+      "schedule_provider_candidates": [
+        "Broxtowe Borough Council"
+      ]
+    },
+    {
+      "code": "E06000060",
+      "name": "Buckinghamshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000117",
+      "name": "Burnley",
+      "schedule_provider_candidates": [
+        "Burnley Council"
+      ]
+    },
+    {
+      "code": "E08000002",
+      "name": "Bury",
+      "schedule_provider_candidates": [
+        "Bury Council"
+      ]
+    },
+    {
+      "code": "W06000018",
+      "name": "Caerphilly",
+      "schedule_provider_candidates": [
+        "Caerphilly"
+      ]
+    },
+    {
+      "code": "E08000033",
+      "name": "Calderdale",
+      "schedule_provider_candidates": [
+        "Calderdale Council"
+      ]
+    },
+    {
+      "code": "E07000008",
+      "name": "Cambridge",
+      "schedule_provider_candidates": [
+        "Cambridge City Council"
+      ]
+    },
+    {
+      "code": "E09000007",
+      "name": "Camden",
+      "schedule_provider_candidates": [
+        "London Borough of Camden"
+      ]
+    },
+    {
+      "code": "E07000192",
+      "name": "Cannock Chase",
+      "schedule_provider_candidates": [
+        "Cannock Chase Council"
+      ]
+    },
+    {
+      "code": "E07000106",
+      "name": "Canterbury",
+      "schedule_provider_candidates": [
+        "Canterbury City Council"
+      ]
+    },
+    {
+      "code": "W06000015",
+      "name": "Cardiff",
+      "schedule_provider_candidates": [
+        "Cardiff Council"
+      ]
+    },
+    {
+      "code": "W06000010",
+      "name": "Carmarthenshire",
+      "schedule_provider_candidates": [
+        "Carmarthenshire County Council"
+      ]
+    },
+    {
+      "code": "E07000069",
+      "name": "Castle Point",
+      "schedule_provider_candidates": [
+        "Castle Point Borough Council"
+      ]
+    },
+    {
+      "code": "N09000004",
+      "name": "Causeway Coast and Glens",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000056",
+      "name": "Central Bedfordshire",
+      "schedule_provider_candidates": [
+        "Central Bedfordshire Council"
+      ]
+    },
+    {
+      "code": "W06000008",
+      "name": "Ceredigion",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000130",
+      "name": "Charnwood",
+      "schedule_provider_candidates": [
+        "Charnwood"
+      ]
+    },
+    {
+      "code": "E07000070",
+      "name": "Chelmsford",
+      "schedule_provider_candidates": [
+        "Chelmsford City Council"
+      ]
+    },
+    {
+      "code": "E07000078",
+      "name": "Cheltenham",
+      "schedule_provider_candidates": [
+        "Cheltenham Borough Council"
+      ]
+    },
+    {
+      "code": "E07000177",
+      "name": "Cherwell",
+      "schedule_provider_candidates": [
+        "Cherwell District Council"
+      ]
+    },
+    {
+      "code": "E06000049",
+      "name": "Cheshire East",
+      "schedule_provider_candidates": [
+        "Cheshire East Council"
+      ]
+    },
+    {
+      "code": "E06000050",
+      "name": "Cheshire West and Chester",
+      "schedule_provider_candidates": [
+        "Cheshire West and Chester Council"
+      ]
+    },
+    {
+      "code": "E07000034",
+      "name": "Chesterfield",
+      "schedule_provider_candidates": [
+        "Chesterfield Borough Council"
+      ]
+    },
+    {
+      "code": "E07000225",
+      "name": "Chichester",
+      "schedule_provider_candidates": [
+        "Chichester District Council"
+      ]
+    },
+    {
+      "code": "E07000118",
+      "name": "Chorley",
+      "schedule_provider_candidates": [
+        "Chorley Council"
+      ]
+    },
+    {
+      "code": "S12000036",
+      "name": "City of Edinburgh",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000001",
+      "name": "City of London",
+      "schedule_provider_candidates": [
+        "London"
+      ]
+    },
+    {
+      "code": "S12000005",
+      "name": "Clackmannanshire",
+      "schedule_provider_candidates": [
+        "Clackmannanshire Council"
+      ]
+    },
+    {
+      "code": "E07000071",
+      "name": "Colchester",
+      "schedule_provider_candidates": [
+        "Colchester City Council"
+      ]
+    },
+    {
+      "code": "W06000003",
+      "name": "Conwy",
+      "schedule_provider_candidates": [
+        "Conwy County Borough Council"
+      ]
+    },
+    {
+      "code": "E06000052",
+      "name": "Cornwall",
+      "schedule_provider_candidates": [
+        "Cornwall Council"
+      ]
+    },
+    {
+      "code": "E07000079",
+      "name": "Cotswold",
+      "schedule_provider_candidates": [
+        "Cotswold District Council"
+      ]
+    },
+    {
+      "code": "E06000047",
+      "name": "County Durham",
+      "schedule_provider_candidates": [
+        "Durham County Council"
+      ]
+    },
+    {
+      "code": "E08000026",
+      "name": "Coventry",
+      "schedule_provider_candidates": [
+        "Coventry City Council"
+      ]
+    },
+    {
+      "code": "E07000226",
+      "name": "Crawley",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000008",
+      "name": "Croydon",
+      "schedule_provider_candidates": [
+        "Croydon Council"
+      ]
+    },
+    {
+      "code": "E06000063",
+      "name": "Cumberland",
+      "schedule_provider_candidates": [
+        "Cumberland Council"
+      ]
+    },
+    {
+      "code": "E07000096",
+      "name": "Dacorum",
+      "schedule_provider_candidates": [
+        "Dacorum Borough Council"
+      ]
+    },
+    {
+      "code": "E06000005",
+      "name": "Darlington",
+      "schedule_provider_candidates": [
+        "Darlington Borough Council"
+      ]
+    },
+    {
+      "code": "E07000107",
+      "name": "Dartford",
+      "schedule_provider_candidates": [
+        "Dartford Borough Council"
+      ]
+    },
+    {
+      "code": "W06000004",
+      "name": "Denbighshire",
+      "schedule_provider_candidates": [
+        "Denbighshire County Council"
+      ]
+    },
+    {
+      "code": "E06000015",
+      "name": "Derby",
+      "schedule_provider_candidates": [
+        "Derby City Council"
+      ]
+    },
+    {
+      "code": "E07000035",
+      "name": "Derbyshire Dales",
+      "schedule_provider_candidates": [
+        "Derbyshire Dales District Council"
+      ]
+    },
+    {
+      "code": "N09000005",
+      "name": "Derry City and Strabane",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E08000017",
+      "name": "Doncaster",
+      "schedule_provider_candidates": [
+        "City of Doncaster Council"
+      ]
+    },
+    {
+      "code": "E06000059",
+      "name": "Dorset",
+      "schedule_provider_candidates": [
+        "Dorset Council"
+      ]
+    },
+    {
+      "code": "E07000108",
+      "name": "Dover",
+      "schedule_provider_candidates": [
+        "Dover District Council"
+      ]
+    },
+    {
+      "code": "E08000027",
+      "name": "Dudley",
+      "schedule_provider_candidates": [
+        "Dudley Metropolitan Borough Council"
+      ]
+    },
+    {
+      "code": "S12000006",
+      "name": "Dumfries and Galloway",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "S12000042",
+      "name": "Dundee City",
+      "schedule_provider_candidates": [
+        "Dundee City Council"
+      ]
+    },
+    {
+      "code": "E09000009",
+      "name": "Ealing",
+      "schedule_provider_candidates": [
+        "Ealing Council"
+      ]
+    },
+    {
+      "code": "S12000008",
+      "name": "East Ayrshire",
+      "schedule_provider_candidates": [
+        "East Ayrshire Council"
+      ]
+    },
+    {
+      "code": "E07000009",
+      "name": "East Cambridgeshire",
+      "schedule_provider_candidates": [
+        "East Cambridgeshire District Council"
+      ]
+    },
+    {
+      "code": "E07000040",
+      "name": "East Devon",
+      "schedule_provider_candidates": [
+        "East Devon District Council"
+      ]
+    },
+    {
+      "code": "S12000045",
+      "name": "East Dunbartonshire",
+      "schedule_provider_candidates": [
+        "East Dunbartonshire Council"
+      ]
+    },
+    {
+      "code": "E07000085",
+      "name": "East Hampshire",
+      "schedule_provider_candidates": [
+        "East Hampshire District Council"
+      ]
+    },
+    {
+      "code": "E07000242",
+      "name": "East Hertfordshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000137",
+      "name": "East Lindsey",
+      "schedule_provider_candidates": [
+        "East Lindsey District Council"
+      ]
+    },
+    {
+      "code": "S12000010",
+      "name": "East Lothian",
+      "schedule_provider_candidates": [
+        "East Lothian"
+      ]
+    },
+    {
+      "code": "S12000011",
+      "name": "East Renfrewshire",
+      "schedule_provider_candidates": [
+        "East Renfrewshire Council"
+      ]
+    },
+    {
+      "code": "E06000011",
+      "name": "East Riding of Yorkshire",
+      "schedule_provider_candidates": [
+        "East Riding of Yorkshire Council"
+      ]
+    },
+    {
+      "code": "E07000193",
+      "name": "East Staffordshire",
+      "schedule_provider_candidates": [
+        "East Staffordshire Borough Council"
+      ]
+    },
+    {
+      "code": "E07000244",
+      "name": "East Suffolk",
+      "schedule_provider_candidates": [
+        "East Suffolk Council"
+      ]
+    },
+    {
+      "code": "E07000061",
+      "name": "Eastbourne",
+      "schedule_provider_candidates": [
+        "Eastbourne Borough Council"
+      ]
+    },
+    {
+      "code": "E07000086",
+      "name": "Eastleigh",
+      "schedule_provider_candidates": [
+        "Eastleigh Borough Council"
+      ]
+    },
+    {
+      "code": "E07000207",
+      "name": "Elmbridge",
+      "schedule_provider_candidates": [
+        "Elmbridge Borough Council"
+      ]
+    },
+    {
+      "code": "E09000010",
+      "name": "Enfield",
+      "schedule_provider_candidates": [
+        "Enfield Council"
+      ]
+    },
+    {
+      "code": "E07000072",
+      "name": "Epping Forest",
+      "schedule_provider_candidates": [
+        "Epping Forest District Council"
+      ]
+    },
+    {
+      "code": "E07000208",
+      "name": "Epsom and Ewell",
+      "schedule_provider_candidates": [
+        "Epsom and Ewell Borough Council"
+      ]
+    },
+    {
+      "code": "E07000036",
+      "name": "Erewash",
+      "schedule_provider_candidates": [
+        "Erewash Borough Council"
+      ]
+    },
+    {
+      "code": "E07000041",
+      "name": "Exeter",
+      "schedule_provider_candidates": [
+        "Exeter City Council"
+      ]
+    },
+    {
+      "code": "S12000014",
+      "name": "Falkirk",
+      "schedule_provider_candidates": [
+        "Falkirk"
+      ]
+    },
+    {
+      "code": "E07000087",
+      "name": "Fareham",
+      "schedule_provider_candidates": [
+        "Fareham Borough Council"
+      ]
+    },
+    {
+      "code": "E07000010",
+      "name": "Fenland",
+      "schedule_provider_candidates": [
+        "Fenland",
+        "Fenland District Council"
+      ]
+    },
+    {
+      "code": "N09000006",
+      "name": "Fermanagh and Omagh",
+      "schedule_provider_candidates": [
+        "Fermanagh and Omagh District Council"
+      ]
+    },
+    {
+      "code": "S12000047",
+      "name": "Fife",
+      "schedule_provider_candidates": [
+        "Fife Council"
+      ]
+    },
+    {
+      "code": "W06000005",
+      "name": "Flintshire",
+      "schedule_provider_candidates": [
+        "Flintshire"
+      ]
+    },
+    {
+      "code": "E07000112",
+      "name": "Folkestone and Hythe",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000080",
+      "name": "Forest of Dean",
+      "schedule_provider_candidates": [
+        "Forest of Dean District Council"
+      ]
+    },
+    {
+      "code": "E07000119",
+      "name": "Fylde",
+      "schedule_provider_candidates": [
+        "Fylde Council"
+      ]
+    },
+    {
+      "code": "E08000037",
+      "name": "Gateshead",
+      "schedule_provider_candidates": [
+        "Gateshead Council"
+      ]
+    },
+    {
+      "code": "E07000173",
+      "name": "Gedling",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "S12000049",
+      "name": "Glasgow City",
+      "schedule_provider_candidates": [
+        "Glasgow City Council"
+      ]
+    },
+    {
+      "code": "E07000081",
+      "name": "Gloucester",
+      "schedule_provider_candidates": [
+        "Gloucester City Council"
+      ]
+    },
+    {
+      "code": "E07000088",
+      "name": "Gosport",
+      "schedule_provider_candidates": [
+        "Gosport Borough Council"
+      ]
+    },
+    {
+      "code": "E07000109",
+      "name": "Gravesham",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000145",
+      "name": "Great Yarmouth",
+      "schedule_provider_candidates": [
+        "Great Yarmouth Borough Council"
+      ]
+    },
+    {
+      "code": "E09000011",
+      "name": "Greenwich",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000209",
+      "name": "Guildford",
+      "schedule_provider_candidates": [
+        "Guildford Borough Council"
+      ]
+    },
+    {
+      "code": "W06000002",
+      "name": "Gwynedd",
+      "schedule_provider_candidates": [
+        "Gwynedd"
+      ]
+    },
+    {
+      "code": "E09000012",
+      "name": "Hackney",
+      "schedule_provider_candidates": [
+        "London Borough of Hackney"
+      ]
+    },
+    {
+      "code": "E06000006",
+      "name": "Halton",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000013",
+      "name": "Hammersmith and Fulham",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000131",
+      "name": "Harborough",
+      "schedule_provider_candidates": [
+        "Harborough District Council"
+      ]
+    },
+    {
+      "code": "E09000014",
+      "name": "Haringey",
+      "schedule_provider_candidates": [
+        "Haringey Council"
+      ]
+    },
+    {
+      "code": "E07000073",
+      "name": "Harlow",
+      "schedule_provider_candidates": [
+        "Harlow Council"
+      ]
+    },
+    {
+      "code": "E09000015",
+      "name": "Harrow",
+      "schedule_provider_candidates": [
+        "London Borough of Harrow"
+      ]
+    },
+    {
+      "code": "E07000089",
+      "name": "Hart",
+      "schedule_provider_candidates": [
+        "Hart District Council"
+      ]
+    },
+    {
+      "code": "E06000001",
+      "name": "Hartlepool",
+      "schedule_provider_candidates": [
+        "Hartlepool Borough Council"
+      ]
+    },
+    {
+      "code": "E07000062",
+      "name": "Hastings",
+      "schedule_provider_candidates": [
+        "Hastings Borough Council"
+      ]
+    },
+    {
+      "code": "E07000090",
+      "name": "Havant",
+      "schedule_provider_candidates": [
+        "Havant Borough Council"
+      ]
+    },
+    {
+      "code": "E09000016",
+      "name": "Havering",
+      "schedule_provider_candidates": [
+        "London Borough of Havering"
+      ]
+    },
+    {
+      "code": "E06000019",
+      "name": "Herefordshire, County of",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000098",
+      "name": "Hertsmere",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000037",
+      "name": "High Peak",
+      "schedule_provider_candidates": [
+        "High Peak Borough Council"
+      ]
+    },
+    {
+      "code": "S12000017",
+      "name": "Highland",
+      "schedule_provider_candidates": [
+        "Highland"
+      ]
+    },
+    {
+      "code": "E09000017",
+      "name": "Hillingdon",
+      "schedule_provider_candidates": [
+        "London Borough of Hillingdon"
+      ]
+    },
+    {
+      "code": "E07000132",
+      "name": "Hinckley and Bosworth",
+      "schedule_provider_candidates": [
+        "Hinckley & Bosworth Borough Council"
+      ]
+    },
+    {
+      "code": "E07000227",
+      "name": "Horsham",
+      "schedule_provider_candidates": [
+        "Horsham District Council"
+      ]
+    },
+    {
+      "code": "E09000018",
+      "name": "Hounslow",
+      "schedule_provider_candidates": [
+        "London Borough of Hounslow"
+      ]
+    },
+    {
+      "code": "E07000011",
+      "name": "Huntingdonshire",
+      "schedule_provider_candidates": [
+        "Huntingdonshire District Council"
+      ]
+    },
+    {
+      "code": "E07000120",
+      "name": "Hyndburn",
+      "schedule_provider_candidates": [
+        "Hyndburn Borough Council"
+      ]
+    },
+    {
+      "code": "S12000018",
+      "name": "Inverclyde",
+      "schedule_provider_candidates": [
+        "Inverclyde Council"
+      ]
+    },
+    {
+      "code": "E07000202",
+      "name": "Ipswich",
+      "schedule_provider_candidates": [
+        "Ipswich Borough Council"
+      ]
+    },
+    {
+      "code": "W06000001",
+      "name": "Isle of Anglesey",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000046",
+      "name": "Isle of Wight",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000053",
+      "name": "Isles of Scilly",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000019",
+      "name": "Islington",
+      "schedule_provider_candidates": [
+        "Islington Council"
+      ]
+    },
+    {
+      "code": "E09000020",
+      "name": "Kensington and Chelsea",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000146",
+      "name": "King's Lynn and West Norfolk",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000010",
+      "name": "Kingston upon Hull, City of",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000021",
+      "name": "Kingston upon Thames",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E08000034",
+      "name": "Kirklees",
+      "schedule_provider_candidates": [
+        "Kirklees Council"
+      ]
+    },
+    {
+      "code": "E08000011",
+      "name": "Knowsley",
+      "schedule_provider_candidates": [
+        "Knowsley Council"
+      ]
+    },
+    {
+      "code": "E09000022",
+      "name": "Lambeth",
+      "schedule_provider_candidates": [
+        "London Borough of Lambeth"
+      ]
+    },
+    {
+      "code": "E07000121",
+      "name": "Lancaster",
+      "schedule_provider_candidates": [
+        "Lancaster City Council"
+      ]
+    },
+    {
+      "code": "E08000035",
+      "name": "Leeds",
+      "schedule_provider_candidates": [
+        "Leeds"
+      ]
+    },
+    {
+      "code": "E06000016",
+      "name": "Leicester",
+      "schedule_provider_candidates": [
+        "Leicester City Council"
+      ]
+    },
+    {
+      "code": "E07000063",
+      "name": "Lewes",
+      "schedule_provider_candidates": [
+        "Lewes District Council"
+      ]
+    },
+    {
+      "code": "E09000023",
+      "name": "Lewisham",
+      "schedule_provider_candidates": [
+        "London Borough of Lewisham"
+      ]
+    },
+    {
+      "code": "E07000194",
+      "name": "Lichfield",
+      "schedule_provider_candidates": [
+        "Lichfield District Council"
+      ]
+    },
+    {
+      "code": "E07000138",
+      "name": "Lincoln",
+      "schedule_provider_candidates": [
+        "City Of Lincoln Council"
+      ]
+    },
+    {
+      "code": "N09000007",
+      "name": "Lisburn and Castlereagh",
+      "schedule_provider_candidates": [
+        "Lisburn and Castlereagh City Council"
+      ]
+    },
+    {
+      "code": "E08000012",
+      "name": "Liverpool",
+      "schedule_provider_candidates": [
+        "Liverpool City Council"
+      ]
+    },
+    {
+      "code": "E06000032",
+      "name": "Luton",
+      "schedule_provider_candidates": [
+        "Luton"
+      ]
+    },
+    {
+      "code": "E07000110",
+      "name": "Maidstone",
+      "schedule_provider_candidates": [
+        "Maidstone Borough Council"
+      ]
+    },
+    {
+      "code": "E07000074",
+      "name": "Maldon",
+      "schedule_provider_candidates": [
+        "Maldon District Council"
+      ]
+    },
+    {
+      "code": "E07000235",
+      "name": "Malvern Hills",
+      "schedule_provider_candidates": [
+        "Malvern Hills",
+        "Malvern Hills District Council"
+      ]
+    },
+    {
+      "code": "E08000003",
+      "name": "Manchester",
+      "schedule_provider_candidates": [
+        "Manchester City Council"
+      ]
+    },
+    {
+      "code": "E07000174",
+      "name": "Mansfield",
+      "schedule_provider_candidates": [
+        "Mansfield District Council"
+      ]
+    },
+    {
+      "code": "E06000035",
+      "name": "Medway",
+      "schedule_provider_candidates": [
+        "Medway Council"
+      ]
+    },
+    {
+      "code": "E07000133",
+      "name": "Melton",
+      "schedule_provider_candidates": [
+        "Melton Borough Council"
+      ]
+    },
+    {
+      "code": "W06000024",
+      "name": "Merthyr Tydfil",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000024",
+      "name": "Merton",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "N09000008",
+      "name": "Mid and East Antrim",
+      "schedule_provider_candidates": [
+        "Mid and East Antrim"
+      ]
+    },
+    {
+      "code": "E07000042",
+      "name": "Mid Devon",
+      "schedule_provider_candidates": [
+        "Mid Devon District Council"
+      ]
+    },
+    {
+      "code": "E07000203",
+      "name": "Mid Suffolk",
+      "schedule_provider_candidates": [
+        "Mid Suffolk District Council"
+      ]
+    },
+    {
+      "code": "E07000228",
+      "name": "Mid Sussex",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "N09000009",
+      "name": "Mid Ulster",
+      "schedule_provider_candidates": [
+        "Mid Ulster District Council"
+      ]
+    },
+    {
+      "code": "E06000002",
+      "name": "Middlesbrough",
+      "schedule_provider_candidates": [
+        "Middlesbrough Council"
+      ]
+    },
+    {
+      "code": "S12000019",
+      "name": "Midlothian",
+      "schedule_provider_candidates": [
+        "Midlothian Council"
+      ]
+    },
+    {
+      "code": "E06000042",
+      "name": "Milton Keynes",
+      "schedule_provider_candidates": [
+        "Milton Keynes council"
+      ]
+    },
+    {
+      "code": "E07000210",
+      "name": "Mole Valley",
+      "schedule_provider_candidates": [
+        "Mole Valley District Council"
+      ]
+    },
+    {
+      "code": "W06000021",
+      "name": "Monmouthshire",
+      "schedule_provider_candidates": [
+        "Monmouthshire Council"
+      ]
+    },
+    {
+      "code": "S12000020",
+      "name": "Moray",
+      "schedule_provider_candidates": [
+        "Moray Council"
+      ]
+    },
+    {
+      "code": "S12000013",
+      "name": "Na h-Eileanan Siar",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "W06000012",
+      "name": "Neath Port Talbot",
+      "schedule_provider_candidates": [
+        "Neath Port Talbot Council"
+      ]
+    },
+    {
+      "code": "E07000091",
+      "name": "New Forest",
+      "schedule_provider_candidates": [
+        "New Forest District Council"
+      ]
+    },
+    {
+      "code": "E07000175",
+      "name": "Newark and Sherwood",
+      "schedule_provider_candidates": [
+        "Newark & Sherwood District Council"
+      ]
+    },
+    {
+      "code": "E08000021",
+      "name": "Newcastle upon Tyne",
+      "schedule_provider_candidates": [
+        "Newcastle upon Tyne"
+      ]
+    },
+    {
+      "code": "E07000195",
+      "name": "Newcastle-under-Lyme",
+      "schedule_provider_candidates": [
+        "Newcastle Under Lyme Borough Council"
+      ]
+    },
+    {
+      "code": "E09000025",
+      "name": "Newham",
+      "schedule_provider_candidates": [
+        "London Borough of Newham"
+      ]
+    },
+    {
+      "code": "W06000022",
+      "name": "Newport",
+      "schedule_provider_candidates": [
+        "Newport City Council"
+      ]
+    },
+    {
+      "code": "N09000010",
+      "name": "Newry, Mourne and Down",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "S12000021",
+      "name": "North Ayrshire",
+      "schedule_provider_candidates": [
+        "North Ayrshire Council"
+      ]
+    },
+    {
+      "code": "E07000043",
+      "name": "North Devon",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000038",
+      "name": "North East Derbyshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000012",
+      "name": "North East Lincolnshire",
+      "schedule_provider_candidates": [
+        "North East Lincolnshire Council"
+      ]
+    },
+    {
+      "code": "E07000099",
+      "name": "North Hertfordshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000139",
+      "name": "North Kesteven",
+      "schedule_provider_candidates": [
+        "North Kesteven District Council"
+      ]
+    },
+    {
+      "code": "S12000050",
+      "name": "North Lanarkshire",
+      "schedule_provider_candidates": [
+        "North Lanarkshire Council"
+      ]
+    },
+    {
+      "code": "E06000013",
+      "name": "North Lincolnshire",
+      "schedule_provider_candidates": [
+        "North Lincolnshire Council"
+      ]
+    },
+    {
+      "code": "E07000147",
+      "name": "North Norfolk",
+      "schedule_provider_candidates": [
+        "North Norfolk District Council"
+      ]
+    },
+    {
+      "code": "E06000061",
+      "name": "North Northamptonshire",
+      "schedule_provider_candidates": [
+        "North Northamptonshire council"
+      ]
+    },
+    {
+      "code": "E06000024",
+      "name": "North Somerset",
+      "schedule_provider_candidates": [
+        "North Somerset Council"
+      ]
+    },
+    {
+      "code": "E08000022",
+      "name": "North Tyneside",
+      "schedule_provider_candidates": [
+        "North Tyneside Council"
+      ]
+    },
+    {
+      "code": "E07000218",
+      "name": "North Warwickshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000134",
+      "name": "North West Leicestershire",
+      "schedule_provider_candidates": [
+        "North West Leicestershire District Council"
+      ]
+    },
+    {
+      "code": "E06000065",
+      "name": "North Yorkshire",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000057",
+      "name": "Northumberland",
+      "schedule_provider_candidates": [
+        "Northumberland County Council"
+      ]
+    },
+    {
+      "code": "E07000148",
+      "name": "Norwich",
+      "schedule_provider_candidates": [
+        "Norwich City Council"
+      ]
+    },
+    {
+      "code": "E06000018",
+      "name": "Nottingham",
+      "schedule_provider_candidates": [
+        "Nottingham City Council"
+      ]
+    },
+    {
+      "code": "E07000219",
+      "name": "Nuneaton and Bedworth",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000135",
+      "name": "Oadby and Wigston",
+      "schedule_provider_candidates": [
+        "Oadby and Wigston Council"
+      ]
+    },
+    {
+      "code": "E08000004",
+      "name": "Oldham",
+      "schedule_provider_candidates": [
+        "Oldham Council"
+      ]
+    },
+    {
+      "code": "S12000023",
+      "name": "Orkney Islands",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000178",
+      "name": "Oxford",
+      "schedule_provider_candidates": [
+        "Oxford City Council"
+      ]
+    },
+    {
+      "code": "W06000009",
+      "name": "Pembrokeshire",
+      "schedule_provider_candidates": [
+        "Pembrokeshire County Council"
+      ]
+    },
+    {
+      "code": "E07000122",
+      "name": "Pendle",
+      "schedule_provider_candidates": [
+        "Pendle Borough Council"
+      ]
+    },
+    {
+      "code": "S12000048",
+      "name": "Perth and Kinross",
+      "schedule_provider_candidates": [
+        "Perth and Kinross Council"
+      ]
+    },
+    {
+      "code": "E06000031",
+      "name": "Peterborough",
+      "schedule_provider_candidates": [
+        "Peterborough City Council"
+      ]
+    },
+    {
+      "code": "E06000026",
+      "name": "Plymouth",
+      "schedule_provider_candidates": [
+        "Plymouth City Council"
+      ]
+    },
+    {
+      "code": "E06000044",
+      "name": "Portsmouth",
+      "schedule_provider_candidates": [
+        "Portsmouth City Council"
+      ]
+    },
+    {
+      "code": "W06000023",
+      "name": "Powys",
+      "schedule_provider_candidates": [
+        "Powys County Council"
+      ]
+    },
+    {
+      "code": "E07000123",
+      "name": "Preston",
+      "schedule_provider_candidates": [
+        "Preston City Council"
+      ]
+    },
+    {
+      "code": "E06000038",
+      "name": "Reading",
+      "schedule_provider_candidates": [
+        "Reading Council"
+      ]
+    },
+    {
+      "code": "E09000026",
+      "name": "Redbridge",
+      "schedule_provider_candidates": [
+        "Redbridge Council"
+      ]
+    },
+    {
+      "code": "E06000003",
+      "name": "Redcar and Cleveland",
+      "schedule_provider_candidates": [
+        "Redcar & Cleveland"
+      ]
+    },
+    {
+      "code": "E07000236",
+      "name": "Redditch",
+      "schedule_provider_candidates": [
+        "Redditch Borough Council"
+      ]
+    },
+    {
+      "code": "E07000211",
+      "name": "Reigate and Banstead",
+      "schedule_provider_candidates": [
+        "Reigate & Banstead Borough Council"
+      ]
+    },
+    {
+      "code": "S12000038",
+      "name": "Renfrewshire",
+      "schedule_provider_candidates": [
+        "Renfrewshire Council"
+      ]
+    },
+    {
+      "code": "W06000016",
+      "name": "Rhondda Cynon Taf",
+      "schedule_provider_candidates": [
+        "Rhondda Cynon Taf County Borough Council"
+      ]
+    },
+    {
+      "code": "E07000124",
+      "name": "Ribble Valley",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E09000027",
+      "name": "Richmond upon Thames",
+      "schedule_provider_candidates": [
+        "London Borough of Richmond upon Thames"
+      ]
+    },
+    {
+      "code": "E08000005",
+      "name": "Rochdale",
+      "schedule_provider_candidates": [
+        "Rochdale Borough Council"
+      ]
+    },
+    {
+      "code": "E07000075",
+      "name": "Rochford",
+      "schedule_provider_candidates": [
+        "Rochford District Council"
+      ]
+    },
+    {
+      "code": "E07000125",
+      "name": "Rossendale",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000064",
+      "name": "Rother",
+      "schedule_provider_candidates": [
+        "Rother District Council"
+      ]
+    },
+    {
+      "code": "E08000018",
+      "name": "Rotherham",
+      "schedule_provider_candidates": [
+        "Rotherham"
+      ]
+    },
+    {
+      "code": "E07000220",
+      "name": "Rugby",
+      "schedule_provider_candidates": [
+        "Rugby Borough Council"
+      ]
+    },
+    {
+      "code": "E07000212",
+      "name": "Runnymede",
+      "schedule_provider_candidates": [
+        "Runnymede Borough Council"
+      ]
+    },
+    {
+      "code": "E07000176",
+      "name": "Rushcliffe",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000092",
+      "name": "Rushmoor",
+      "schedule_provider_candidates": [
+        "Rushmoor Borough Council"
+      ]
+    },
+    {
+      "code": "E06000017",
+      "name": "Rutland",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E08000006",
+      "name": "Salford",
+      "schedule_provider_candidates": [
+        "Salford City Council"
+      ]
+    },
+    {
+      "code": "E08000028",
+      "name": "Sandwell",
+      "schedule_provider_candidates": [
+        "Sandwell Council"
+      ]
+    },
+    {
+      "code": "S12000026",
+      "name": "Scottish Borders",
+      "schedule_provider_candidates": [
+        "Scottish Borders Council"
+      ]
+    },
+    {
+      "code": "E08000014",
+      "name": "Sefton",
+      "schedule_provider_candidates": [
+        "Sefton Council"
+      ]
+    },
+    {
+      "code": "E07000111",
+      "name": "Sevenoaks",
+      "schedule_provider_candidates": [
+        "Sevenoaks District Council"
+      ]
+    },
+    {
+      "code": "E08000039",
+      "name": "Sheffield",
+      "schedule_provider_candidates": [
+        "Sheffield City Council"
+      ]
+    },
+    {
+      "code": "S12000027",
+      "name": "Shetland Islands",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000051",
+      "name": "Shropshire",
+      "schedule_provider_candidates": [
+        "Shropshire Council"
+      ]
+    },
+    {
+      "code": "E06000039",
+      "name": "Slough",
+      "schedule_provider_candidates": [
+        "Slough Borough Council"
+      ]
+    },
+    {
+      "code": "E08000029",
+      "name": "Solihull",
+      "schedule_provider_candidates": [
+        "Solihull Council"
+      ]
+    },
+    {
+      "code": "E06000066",
+      "name": "Somerset",
+      "schedule_provider_candidates": [
+        "Somerset Council",
+        "Somerset County Council"
+      ]
+    },
+    {
+      "code": "S12000028",
+      "name": "South Ayrshire",
+      "schedule_provider_candidates": [
+        "South Ayrshire Council"
+      ]
+    },
+    {
+      "code": "E07000012",
+      "name": "South Cambridgeshire",
+      "schedule_provider_candidates": [
+        "South Cambridgeshire District Council"
+      ]
+    },
+    {
+      "code": "E07000039",
+      "name": "South Derbyshire",
+      "schedule_provider_candidates": [
+        "South Derbyshire District Council"
+      ]
+    },
+    {
+      "code": "E06000025",
+      "name": "South Gloucestershire",
+      "schedule_provider_candidates": [
+        "South Gloucestershire Council"
+      ]
+    },
+    {
+      "code": "E07000044",
+      "name": "South Hams",
+      "schedule_provider_candidates": [
+        "South Hams District Council"
+      ]
+    },
+    {
+      "code": "E07000140",
+      "name": "South Holland",
+      "schedule_provider_candidates": [
+        "South Holland District Council"
+      ]
+    },
+    {
+      "code": "E07000141",
+      "name": "South Kesteven",
+      "schedule_provider_candidates": [
+        "South Kesteven District Council"
+      ]
+    },
+    {
+      "code": "S12000029",
+      "name": "South Lanarkshire",
+      "schedule_provider_candidates": [
+        "South Lanarkshire Council"
+      ]
+    },
+    {
+      "code": "E07000149",
+      "name": "South Norfolk",
+      "schedule_provider_candidates": [
+        "South Norfolk Council"
+      ]
+    },
+    {
+      "code": "E07000179",
+      "name": "South Oxfordshire",
+      "schedule_provider_candidates": [
+        "South Oxfordshire District Council"
+      ]
+    },
+    {
+      "code": "E07000126",
+      "name": "South Ribble",
+      "schedule_provider_candidates": [
+        "South Ribble Borough Council"
+      ]
+    },
+    {
+      "code": "E07000196",
+      "name": "South Staffordshire",
+      "schedule_provider_candidates": [
+        "South Staffordshire Council"
+      ]
+    },
+    {
+      "code": "E08000023",
+      "name": "South Tyneside",
+      "schedule_provider_candidates": [
+        "South Tyneside Council"
+      ]
+    },
+    {
+      "code": "E06000045",
+      "name": "Southampton",
+      "schedule_provider_candidates": [
+        "Southampton City Council"
+      ]
+    },
+    {
+      "code": "E06000033",
+      "name": "Southend-on-Sea",
+      "schedule_provider_candidates": [
+        "Southend-on-Sea City Council"
+      ]
+    },
+    {
+      "code": "E09000028",
+      "name": "Southwark",
+      "schedule_provider_candidates": [
+        "London Borough of Southwark"
+      ]
+    },
+    {
+      "code": "E07000213",
+      "name": "Spelthorne",
+      "schedule_provider_candidates": [
+        "Spelthorne Borough Council"
+      ]
+    },
+    {
+      "code": "E07000240",
+      "name": "St Albans",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E08000013",
+      "name": "St. Helens",
+      "schedule_provider_candidates": [
+        "St Helens Council"
+      ]
+    },
+    {
+      "code": "E07000197",
+      "name": "Stafford",
+      "schedule_provider_candidates": [
+        "Stafford Borough Council"
+      ]
+    },
+    {
+      "code": "E07000198",
+      "name": "Staffordshire Moorlands",
+      "schedule_provider_candidates": [
+        "Staffordshire Moorlands District Council"
+      ]
+    },
+    {
+      "code": "E07000243",
+      "name": "Stevenage",
+      "schedule_provider_candidates": [
+        "Stevenage Borough Council"
+      ]
+    },
+    {
+      "code": "S12000030",
+      "name": "Stirling",
+      "schedule_provider_candidates": [
+        "Stirling Council"
+      ]
+    },
+    {
+      "code": "E08000007",
+      "name": "Stockport",
+      "schedule_provider_candidates": [
+        "Stockport Council"
+      ]
+    },
+    {
+      "code": "E06000004",
+      "name": "Stockton-on-Tees",
+      "schedule_provider_candidates": [
+        "Stockton-on-Tees Borough Council"
+      ]
+    },
+    {
+      "code": "E06000021",
+      "name": "Stoke-on-Trent",
+      "schedule_provider_candidates": [
+        "Stoke-on-Trent"
+      ]
+    },
+    {
+      "code": "E07000221",
+      "name": "Stratford-on-Avon",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000082",
+      "name": "Stroud",
+      "schedule_provider_candidates": [
+        "Stroud District Council"
+      ]
+    },
+    {
+      "code": "E08000024",
+      "name": "Sunderland",
+      "schedule_provider_candidates": [
+        "Sunderland City Council"
+      ]
+    },
+    {
+      "code": "E07000214",
+      "name": "Surrey Heath",
+      "schedule_provider_candidates": [
+        "Surrey Heath Borough Council"
+      ]
+    },
+    {
+      "code": "E09000029",
+      "name": "Sutton",
+      "schedule_provider_candidates": [
+        "Sutton Council"
+      ]
+    },
+    {
+      "code": "E07000113",
+      "name": "Swale",
+      "schedule_provider_candidates": [
+        "Swale Borough Council"
+      ]
+    },
+    {
+      "code": "W06000011",
+      "name": "Swansea",
+      "schedule_provider_candidates": [
+        "Swansea Council"
+      ]
+    },
+    {
+      "code": "E06000030",
+      "name": "Swindon",
+      "schedule_provider_candidates": [
+        "Swindon Borough Council"
+      ]
+    },
+    {
+      "code": "E08000008",
+      "name": "Tameside",
+      "schedule_provider_candidates": [
+        "Tameside Metropolitan Borough Council"
+      ]
+    },
+    {
+      "code": "E07000199",
+      "name": "Tamworth",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000215",
+      "name": "Tandridge",
+      "schedule_provider_candidates": [
+        "Tandridge District Council"
+      ]
+    },
+    {
+      "code": "E07000045",
+      "name": "Teignbridge",
+      "schedule_provider_candidates": [
+        "Teignbridge District Council"
+      ]
+    },
+    {
+      "code": "E06000020",
+      "name": "Telford and Wrekin",
+      "schedule_provider_candidates": [
+        "Telford and Wrekin Council"
+      ]
+    },
+    {
+      "code": "E07000076",
+      "name": "Tendring",
+      "schedule_provider_candidates": [
+        "Tendring District Council"
+      ]
+    },
+    {
+      "code": "E07000093",
+      "name": "Test Valley",
+      "schedule_provider_candidates": [
+        "Test Valley Borough Council"
+      ]
+    },
+    {
+      "code": "E07000083",
+      "name": "Tewkesbury",
+      "schedule_provider_candidates": [
+        "Tewkesbury Borough Council"
+      ]
+    },
+    {
+      "code": "E07000114",
+      "name": "Thanet",
+      "schedule_provider_candidates": [
+        "Thanet District Council"
+      ]
+    },
+    {
+      "code": "E07000102",
+      "name": "Three Rivers",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E06000034",
+      "name": "Thurrock",
+      "schedule_provider_candidates": [
+        "Thurrock"
+      ]
+    },
+    {
+      "code": "E07000115",
+      "name": "Tonbridge and Malling",
+      "schedule_provider_candidates": [
+        "Tonbridge and Malling Borough Council"
+      ]
+    },
+    {
+      "code": "E06000027",
+      "name": "Torbay",
+      "schedule_provider_candidates": [
+        "Torbay Council"
+      ]
+    },
+    {
+      "code": "W06000020",
+      "name": "Torfaen",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000046",
+      "name": "Torridge",
+      "schedule_provider_candidates": [
+        "Torridge Council"
+      ]
+    },
+    {
+      "code": "E09000030",
+      "name": "Tower Hamlets",
+      "schedule_provider_candidates": [
+        "London Borough of Tower Hamlets"
+      ]
+    },
+    {
+      "code": "E08000009",
+      "name": "Trafford",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "E07000116",
+      "name": "Tunbridge Wells",
+      "schedule_provider_candidates": [
+        "Tunbridge Wells"
+      ]
+    },
+    {
+      "code": "E07000077",
+      "name": "Uttlesford",
+      "schedule_provider_candidates": [
+        "Uttlesford District Council"
+      ]
+    },
+    {
+      "code": "W06000014",
+      "name": "Vale of Glamorgan",
+      "schedule_provider_candidates": [
+        "Vale of Glamorgan Council"
+      ]
+    },
+    {
+      "code": "E07000180",
+      "name": "Vale of White Horse",
+      "schedule_provider_candidates": [
+        "Vale of White Horse District Council"
+      ]
+    },
+    {
+      "code": "E08000036",
+      "name": "Wakefield",
+      "schedule_provider_candidates": [
+        "Wakefield Council"
+      ]
+    },
+    {
+      "code": "E08000030",
+      "name": "Walsall",
+      "schedule_provider_candidates": [
+        "Walsall Council"
+      ]
+    },
+    {
+      "code": "E09000031",
+      "name": "Waltham Forest",
+      "schedule_provider_candidates": [
+        "Waltham Forest"
+      ]
+    },
+    {
+      "code": "E09000032",
+      "name": "Wandsworth",
+      "schedule_provider_candidates": [
+        "Wandsworth Council"
+      ]
+    },
+    {
+      "code": "E06000007",
+      "name": "Warrington",
+      "schedule_provider_candidates": [
+        "Warrington Borough Council"
+      ]
+    },
+    {
+      "code": "E07000222",
+      "name": "Warwick",
+      "schedule_provider_candidates": [
+        "Warwick District Council"
+      ]
+    },
+    {
+      "code": "E07000103",
+      "name": "Watford",
+      "schedule_provider_candidates": [
+        "Watford Borough Council"
+      ]
+    },
+    {
+      "code": "E07000216",
+      "name": "Waverley",
+      "schedule_provider_candidates": [
+        "Waverley Borough Council"
+      ]
+    },
+    {
+      "code": "E07000065",
+      "name": "Wealden",
+      "schedule_provider_candidates": [
+        "Wealden District Council"
+      ]
+    },
+    {
+      "code": "E07000241",
+      "name": "Welwyn Hatfield",
+      "schedule_provider_candidates": [
+        "Welwyn Hatfield Borough Council"
+      ]
+    },
+    {
+      "code": "E06000037",
+      "name": "West Berkshire",
+      "schedule_provider_candidates": [
+        "West Berkshire Council"
+      ]
+    },
+    {
+      "code": "E07000047",
+      "name": "West Devon",
+      "schedule_provider_candidates": [
+        "West Devon Borough Council"
+      ]
+    },
+    {
+      "code": "S12000039",
+      "name": "West Dunbartonshire",
+      "schedule_provider_candidates": [
+        "West Dunbartonshire Council"
+      ]
+    },
+    {
+      "code": "E07000127",
+      "name": "West Lancashire",
+      "schedule_provider_candidates": [
+        "West Lancashire Council"
+      ]
+    },
+    {
+      "code": "E07000142",
+      "name": "West Lindsey",
+      "schedule_provider_candidates": [
+        "West Lindsey District Council"
+      ]
+    },
+    {
+      "code": "S12000040",
+      "name": "West Lothian",
+      "schedule_provider_candidates": [
+        "West Lothian Council"
+      ]
+    },
+    {
+      "code": "E06000062",
+      "name": "West Northamptonshire",
+      "schedule_provider_candidates": [
+        "West Northamptonshire council"
+      ]
+    },
+    {
+      "code": "E07000181",
+      "name": "West Oxfordshire",
+      "schedule_provider_candidates": [
+        "West Oxfordshire District Council"
+      ]
+    },
+    {
+      "code": "E07000245",
+      "name": "West Suffolk",
+      "schedule_provider_candidates": [
+        "West Suffolk Council"
+      ]
+    },
+    {
+      "code": "E09000033",
+      "name": "Westminster",
+      "schedule_provider_candidates": [
+        "Westminster City Council"
+      ]
+    },
+    {
+      "code": "E06000064",
+      "name": "Westmorland and Furness",
+      "schedule_provider_candidates": [
+        "Westmorland & Furness Council"
+      ]
+    },
+    {
+      "code": "E08000010",
+      "name": "Wigan",
+      "schedule_provider_candidates": [
+        "Wigan Council"
+      ]
+    },
+    {
+      "code": "E06000054",
+      "name": "Wiltshire",
+      "schedule_provider_candidates": [
+        "Wiltshire Council"
+      ]
+    },
+    {
+      "code": "E07000094",
+      "name": "Winchester",
+      "schedule_provider_candidates": [
+        "Winchester City Council"
+      ]
+    },
+    {
+      "code": "E06000040",
+      "name": "Windsor and Maidenhead",
+      "schedule_provider_candidates": [
+        "Windsor and Maidenhead"
+      ]
+    },
+    {
+      "code": "E08000015",
+      "name": "Wirral",
+      "schedule_provider_candidates": [
+        "Wirral Council"
+      ]
+    },
+    {
+      "code": "E07000217",
+      "name": "Woking",
+      "schedule_provider_candidates": [
+        "Woking Borough Council"
+      ]
+    },
+    {
+      "code": "E06000041",
+      "name": "Wokingham",
+      "schedule_provider_candidates": [
+        "Wokingham Borough Council"
+      ]
+    },
+    {
+      "code": "E08000031",
+      "name": "Wolverhampton",
+      "schedule_provider_candidates": [
+        "Wolverhampton City Council"
+      ]
+    },
+    {
+      "code": "E07000237",
+      "name": "Worcester",
+      "schedule_provider_candidates": [
+        "Worcester City"
+      ]
+    },
+    {
+      "code": "E07000229",
+      "name": "Worthing",
+      "schedule_provider_candidates": []
+    },
+    {
+      "code": "W06000006",
+      "name": "Wrexham",
+      "schedule_provider_candidates": [
+        "Wrexham County Borough Council"
+      ]
+    },
+    {
+      "code": "E07000238",
+      "name": "Wychavon",
+      "schedule_provider_candidates": [
+        "Wychavon"
+      ]
+    },
+    {
+      "code": "E07000128",
+      "name": "Wyre",
+      "schedule_provider_candidates": [
+        "Wyre Borough Council"
+      ]
+    },
+    {
+      "code": "E07000239",
+      "name": "Wyre Forest",
+      "schedule_provider_candidates": [
+        "Wyre Forest District Council"
+      ]
+    },
+    {
+      "code": "E06000014",
+      "name": "York",
+      "schedule_provider_candidates": [
+        "City of York Council"
+      ]
+    }
+  ],
+  "providers": [
+    "Aberdeen City Council",
+    "Aberdeenshire Council",
+    "Adur & Worthing Councils",
+    "Allerdale Borough Council",
+    "Amber Valley Borough Council",
+    "Anglesey",
+    "Angus Council",
+    "Antrim and Newtownabbey",
+    "Apps by imactivate",
+    "Ards and North Down Borough Council",
+    "Armagh City Banbridge & Craigavon",
+    "Arun District Council",
+    "Ashfield District Council",
+    "Ashford Borough Council",
+    "Aylesbury Vale District Council",
+    "Babergh and Mid Suffolk District Councils",
+    "Babergh District Council",
+    "Barnsley Metropolitan Borough Council",
+    "Barrow area",
+    "Basildon Council",
+    "Basingstoke and Deane Borough Council",
+    "Bassetlaw District Council",
+    "Bath & North East Somerset Council",
+    "BCP Council",
+    "Bedford Borough Council",
+    "Belfast City Council",
+    "BinDay (South & Vale)",
+    "Birmingham City Council",
+    "Blaby District Council",
+    "Blackburn with Darwen Borough Council",
+    "Blackpool Council",
+    "Blaenau Gwent County Borough Council",
+    "Bolsover District Council",
+    "Bolton Council",
+    "Borough Council of King's Lynn & West Norfolk",
+    "Borough of Broxbourne Council",
+    "Boston Borough Council",
+    "Bracknell Forest Council",
+    "Bradford Metropolitan District Council",
+    "Braintree District Council",
+    "Breckland Council",
+    "Brent Council",
+    "Bridgend County Borough Council",
+    "Bristol City Council",
+    "Broadland District Council",
+    "Bromsgrove & Redditch Councils",
+    "Broxtowe Borough Council",
+    "Buckinghamshire: Formerly (Chiltern",
+    "Burnley Council",
+    "Bury Council",
+    "Caerphilly",
+    "Calderdale Council",
+    "Cambridge City Council",
+    "Cambridge City Council (Deprecated)",
+    "Cannock Chase Council",
+    "Canterbury City Council",
+    "Cardiff Council",
+    "Carmarthenshire County Council",
+    "Castle Point Borough Council",
+    "Central Bedfordshire Council",
+    "Charnwood",
+    "Chelmsford City Council",
+    "Cheltenham Borough Council",
+    "Cherwell District Council",
+    "Cheshire East Council",
+    "Cheshire West and Chester Council",
+    "Chesterfield Borough Council",
+    "Chichester District Council",
+    "Chorley Council",
+    "City of Doncaster Council",
+    "City Of Lincoln Council",
+    "City of York Council",
+    "Clackmannanshire Council",
+    "Colchester City Council",
+    "Conwy County Borough Council",
+    "Cornwall Council",
+    "Cotswold District Council",
+    "Coventry City Council",
+    "Crawley Borough Council (myCrawley)",
+    "Croydon Council",
+    "Cumberland Council",
+    "Dacorum Borough Council",
+    "Darlington Borough Council",
+    "Dartford Borough Council",
+    "Denbighshire County Council",
+    "Deprecated: Buckinghamshire",
+    "Derby City Council",
+    "Derbyshire Dales District Council",
+    "Dorset Council",
+    "Dover District Council",
+    "Dudley Metropolitan Borough Council",
+    "Dundee City Council",
+    "Dundee MyBins",
+    "Durham County Council",
+    "Ealing Council",
+    "East Ayrshire Council",
+    "East Cambridgeshire District Council",
+    "East Devon District Council",
+    "East Dunbartonshire Council",
+    "East Hampshire District Council",
+    "East Herts Council",
+    "East Lindsey District Council",
+    "East Lothian",
+    "East Northamptonshire and Wellingborough",
+    "East Renfrewshire Council",
+    "East Riding of Yorkshire Council",
+    "East Staffordshire Borough Council",
+    "East Suffolk Council",
+    "Eastbourne Borough Council",
+    "Eastleigh Borough Council",
+    "Eden area",
+    "Elmbridge Borough Council",
+    "Enfield Council",
+    "Environment First",
+    "Epping Forest District Council",
+    "Epsom and Ewell Borough Council",
+    "Erewash Borough Council",
+    "Exeter City Council",
+    "Falkirk",
+    "Fareham Borough Council",
+    "FCC Environment",
+    "Fenland",
+    "Fenland District Council",
+    "Fermanagh and Omagh District Council",
+    "Fife Council",
+    "Flintshire",
+    "Folkestone and Hythe District Councol",
+    "Forest of Dean District Council",
+    "Fylde Council",
+    "Gateshead Council",
+    "Gedling Borough Council (unofficial)",
+    "Glasgow City Council",
+    "Gloucester City Council",
+    "Gosport Borough Council",
+    "Great Yarmouth Borough Council",
+    "Greater Cambridge Waste",
+    "Guildford Borough Council",
+    "Gwynedd",
+    "Harborough District Council",
+    "Haringey Council",
+    "Harlow Council",
+    "Hart District Council",
+    "Hartlepool Borough Council",
+    "Hastings Borough Council",
+    "Havant Borough Council",
+    "Herefordshire City Council",
+    "High Peak Borough Council",
+    "Highland",
+    "Hinckley & Bosworth Borough Council",
+    "Horsham District Council",
+    "Hull City Council",
+    "Huntingdonshire District Council",
+    "Hyndburn Borough Council",
+    "Inverclyde Council",
+    "Ipswich Borough Council",
+    "Islington Council",
+    "iTouchVision Source using the encrypted API",
+    "Joint Waste Solutions",
+    "Kirklees Council",
+    "Knowsley Council",
+    "Lancaster City Council",
+    "Leeds",
+    "Leicester City Council",
+    "Lewes District Council",
+    "Lichfield District Council",
+    "Lisburn and Castlereagh City Council",
+    "Liverpool City Council",
+    "London",
+    "London Borough of Barking and Dagenham",
+    "London Borough of Barnet",
+    "London Borough of Bexley",
+    "London Borough of Bromley",
+    "London Borough of Camden",
+    "London Borough of Hackney",
+    "London Borough of Harrow",
+    "London Borough of Havering",
+    "London Borough of Hillingdon",
+    "London Borough of Hounslow",
+    "London Borough of Lambeth",
+    "London Borough of Lewisham",
+    "London Borough of Merton (New)",
+    "London Borough of Merton (Old)",
+    "London Borough of Newham",
+    "London Borough of Richmond upon Thames",
+    "London Borough of Southwark",
+    "London Borough of Tower Hamlets",
+    "Luton",
+    "Maidstone Borough Council",
+    "Maldon District Council",
+    "Malvern Hills",
+    "Malvern Hills District Council",
+    "Manchester City Council",
+    "Mansfield District Council",
+    "Medway Council",
+    "Melton Borough Council",
+    "Mendip District Council",
+    "Mid and East Antrim",
+    "Mid Devon District Council",
+    "Mid Suffolk District Council",
+    "Mid Sussex District Council (Whitespace WRP)",
+    "Mid Ulster District Council",
+    "Middlesbrough Council",
+    "Midlothian Council",
+    "Milton Keynes council",
+    "Mole Valley District Council",
+    "Monmouthshire Council",
+    "Moray Council",
+    "Neath Port Talbot Council",
+    "New Forest District Council",
+    "Newark & Sherwood District Council",
+    "Newcastle City Council",
+    "Newcastle Under Lyme Borough Council",
+    "Newcastle upon Tyne",
+    "Newport City Council",
+    "North Ayrshire Council",
+    "North East Lincolnshire Council",
+    "North Herts Council",
+    "North Kesteven District Council",
+    "North Lanarkshire Council",
+    "North Lincolnshire Council",
+    "North Norfolk District Council",
+    "North Northamptonshire council",
+    "North Somerset Council",
+    "North Tyneside Council",
+    "North West Leicestershire District Council",
+    "North Yorkshire Council - Craven",
+    "North Yorkshire Council - Hambleton",
+    "North Yorkshire Council - Harrogate",
+    "North Yorkshire Council - Richmondshire",
+    "North Yorkshire Council - Ryedale",
+    "North Yorkshire Council - Scarborough",
+    "North Yorkshire Council - Selby",
+    "Northumberland County Council",
+    "Norwich City Council",
+    "Nottingham City Council",
+    "Oadby and Wigston Council",
+    "Oldham Council",
+    "Oxford City Council",
+    "Pembrokeshire County Council",
+    "Pendle Borough Council",
+    "Perth and Kinross Council",
+    "Peterborough City Council",
+    "Plymouth City Council",
+    "Portsmouth City Council",
+    "Powys County Council",
+    "Preston City Council",
+    "Reading Council",
+    "Redbridge Council",
+    "Redcar & Cleveland",
+    "Redditch Borough Council",
+    "Reigate & Banstead Borough Council",
+    "Renfrewshire Council",
+    "Rhondda Cynon Taf County Borough Council",
+    "Rochdale Borough Council",
+    "Rochford District Council",
+    "Rother District Council",
+    "Rotherham",
+    "Royal Borough Of Greenwich",
+    "Rugby Borough Council",
+    "Runnymede Borough Council",
+    "Rushcliffe Brough Council",
+    "Rushmoor Borough Council",
+    "Salford City Council",
+    "Sandwell Council",
+    "Scottish Borders Council",
+    "Sedgemoor District Council",
+    "Sefton Council",
+    "Sevenoaks District Council",
+    "Sheffield City Council",
+    "Shropshire Council",
+    "Slough Borough Council",
+    "Solihull Council",
+    "Somerset Council",
+    "Somerset County Council",
+    "Somerset West & Taunton District Council",
+    "South Ayrshire Council",
+    "South Bucks",
+    "South Cambridgeshire District Council",
+    "South Cambridgeshire District Council (Deprecated)",
+    "South Derbyshire District Council",
+    "South Gloucestershire Council",
+    "South Hams District Council",
+    "South Holland District Council",
+    "South Kesteven District Council",
+    "South Lakeland area",
+    "South Lanarkshire Council",
+    "South Norfolk Council",
+    "South Oxfordshire District Council",
+    "South Ribble Borough Council",
+    "South Somerset District Council",
+    "South Staffordshire Council",
+    "South Tyneside Council",
+    "Southampton City Council",
+    "Southend-on-Sea City Council",
+    "Spelthorne Borough Council",
+    "St Albans City & District Council",
+    "St Helens Council",
+    "Stafford Borough Council",
+    "Staffordshire Moorlands District Council",
+    "Stevenage Borough Council",
+    "Stirling Council",
+    "Stockport Council",
+    "Stockton-on-Tees Borough Council",
+    "Stoke-on-Trent",
+    "Stratford District Council",
+    "Stroud District Council",
+    "Sunderland City Council",
+    "Surrey Heath Borough Council",
+    "Sutton Council",
+    "Swale Borough Council",
+    "Swansea Council",
+    "Swindon Borough Council",
+    "Tameside Metropolitan Borough Council",
+    "Tandridge District Council",
+    "Teignbridge District Council",
+    "Telford and Wrekin Council",
+    "Tendring District Council",
+    "Test Valley Borough Council",
+    "Tewkesbury Borough Council",
+    "Thanet District Council",
+    "The Royal Borough of Kingston Council",
+    "Thurrock",
+    "Tonbridge and Malling Borough Council",
+    "Torbay Council",
+    "Torridge Council",
+    "Tunbridge Wells",
+    "UK",
+    "UK Bin Collection Schedule (UKBCD) project",
+    "Uttlesford District Council",
+    "Vale of Glamorgan Council",
+    "Vale of White Horse District Council",
+    "Wakefield Council",
+    "Wales",
+    "Walsall Council",
+    "Waltham Forest",
+    "Wandsworth Council",
+    "Warrington Borough Council",
+    "Warwick District Council",
+    "Watford Borough Council",
+    "Waverley Borough Council",
+    "Wealden District Council",
+    "Welwyn Hatfield Borough Council",
+    "West Berkshire Council",
+    "West Devon Borough Council",
+    "West Dunbartonshire Council",
+    "West Lancashire Council",
+    "West Lindsey District Council",
+    "West Lothian Council",
+    "West Northamptonshire council",
+    "West Oxfordshire District Council",
+    "West Suffolk Council",
+    "Westminster City Council",
+    "Westmorland & Furness Council",
+    "Wigan Council",
+    "Wiltshire Council",
+    "Winchester City Council",
+    "Windsor and Maidenhead",
+    "Wirral Council",
+    "Woking Borough Council",
+    "Wokingham Borough Council",
+    "Wolverhampton City Council",
+    "Worcester City",
+    "Wrexham County Borough Council",
+    "Wychavon",
+    "Wychavon District Council (Deprecated)",
+    "Wycombe)",
+    "Wyre Borough Council",
+    "Wyre Forest District Council"
+  ]
+}
