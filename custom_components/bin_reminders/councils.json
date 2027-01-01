@@ -272,7 +272,9 @@
     {
       "code": "E06000043",
       "name": "Brighton and Hove",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Brighton & Hove City Council"
+      ]
     },
     {
       "code": "E06000023",
@@ -399,7 +401,9 @@
     {
       "code": "N09000004",
       "name": "Causeway Coast and Glens",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Causeway Coast and Glens Borough Council"
+      ]
     },
     {
       "code": "E06000056",
@@ -479,7 +483,9 @@
     {
       "code": "S12000036",
       "name": "City of Edinburgh",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "City of Edinburgh Council"
+      ]
     },
     {
       "code": "E09000001",
@@ -834,7 +840,9 @@
     {
       "code": "E07000112",
       "name": "Folkestone and Hythe",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Folkestone and Hythe District Council"
+      ]
     },
     {
       "code": "E07000080",
@@ -1148,7 +1156,8 @@
       "code": "E08000035",
       "name": "Leeds",
       "schedule_provider_candidates": [
-        "Leeds"
+        "Leeds",
+        "Leeds City Council"
       ]
     },
     {
@@ -1260,7 +1269,9 @@
     {
       "code": "W06000024",
       "name": "Merthyr Tydfil",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Merthyr Tydfil County Borough Council"
+      ]
     },
     {
       "code": "E09000024",
@@ -1416,7 +1427,9 @@
     {
       "code": "E07000038",
       "name": "North East Derbyshire",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "North East Derbyshire District Council"
+      ]
     },
     {
       "code": "E06000012",
@@ -1520,7 +1533,9 @@
     {
       "code": "E07000219",
       "name": "Nuneaton and Bedworth",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Nuneaton and Bedworth Borough Council"
+      ]
     },
     {
       "code": "E07000135",
@@ -1628,9 +1643,7 @@
     {
       "code": "E07000236",
       "name": "Redditch",
-      "schedule_provider_candidates": [
-        "Redditch Borough Council"
-      ]
+      "schedule_provider_candidates": []
     },
     {
       "code": "E07000211",
@@ -1682,7 +1695,9 @@
     {
       "code": "E07000125",
       "name": "Rossendale",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Rossendale Borough Council"
+      ]
     },
     {
       "code": "E07000064",
@@ -1715,7 +1730,9 @@
     {
       "code": "E07000176",
       "name": "Rushcliffe",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Rushcliffe Borough Council"
+      ]
     },
     {
       "code": "E07000092",
@@ -2103,7 +2120,9 @@
     {
       "code": "E07000102",
       "name": "Three Rivers",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Three Rivers District Council"
+      ]
     },
     {
       "code": "E06000034",
@@ -2148,7 +2167,9 @@
     {
       "code": "E08000009",
       "name": "Trafford",
-      "schedule_provider_candidates": []
+      "schedule_provider_candidates": [
+        "Trafford Council"
+      ]
     },
     {
       "code": "E07000116",
@@ -2433,7 +2454,6 @@
     "Aberdeen City Council",
     "Aberdeenshire Council",
     "Adur & Worthing Councils",
-    "Allerdale Borough Council",
     "Amber Valley Borough Council",
     "Anglesey",
     "Angus Council",
@@ -2473,6 +2493,7 @@
     "Breckland Council",
     "Brent Council",
     "Bridgend County Borough Council",
+    "Brighton & Hove City Council",
     "Bristol City Council",
     "Broadland District Council",
     "Bromsgrove & Redditch Councils",
@@ -2489,6 +2510,7 @@
     "Cardiff Council",
     "Carmarthenshire County Council",
     "Castle Point Borough Council",
+    "Causeway Coast and Glens Borough Council",
     "Central Bedfordshire Council",
     "Charnwood",
     "Chelmsford City Council",
@@ -2500,6 +2522,7 @@
     "Chichester District Council",
     "Chorley Council",
     "City of Doncaster Council",
+    "City of Edinburgh Council",
     "City Of Lincoln Council",
     "City of York Council",
     "Clackmannanshire Council",
@@ -2556,7 +2579,7 @@
     "Fermanagh and Omagh District Council",
     "Fife Council",
     "Flintshire",
-    "Folkestone and Hythe District Councol",
+    "Folkestone and Hythe District Council",
     "Forest of Dean District Council",
     "Fylde Council",
     "Gateshead Council",
@@ -2592,6 +2615,7 @@
     "Knowsley Council",
     "Lancaster City Council",
     "Leeds",
+    "Leeds City Council",
     "Leicester City Council",
     "Lewes District Council",
     "Lichfield District Council",
@@ -2611,7 +2635,6 @@
     "London Borough of Lambeth",
     "London Borough of Lewisham",
     "London Borough of Merton (New)",
-    "London Borough of Merton (Old)",
     "London Borough of Newham",
     "London Borough of Richmond upon Thames",
     "London Borough of Southwark",
@@ -2626,6 +2649,7 @@
     "Medway Council",
     "Melton Borough Council",
     "Mendip District Council",
+    "Merthyr Tydfil County Borough Council",
     "Mid and East Antrim",
     "Mid Devon District Council",
     "Mid Suffolk District Council",
@@ -2637,14 +2661,16 @@
     "Mole Valley District Council",
     "Monmouthshire Council",
     "Moray Council",
+    "Mourne and Down District Council",
     "Neath Port Talbot Council",
     "New Forest District Council",
     "Newark & Sherwood District Council",
-    "Newcastle City Council",
     "Newcastle Under Lyme Borough Council",
     "Newcastle upon Tyne",
     "Newport City Council",
+    "Newry",
     "North Ayrshire Council",
+    "North East Derbyshire District Council",
     "North East Lincolnshire Council",
     "North Herts Council",
     "North Kesteven District Council",
@@ -2665,6 +2691,7 @@
     "Northumberland County Council",
     "Norwich City Council",
     "Nottingham City Council",
+    "Nuneaton and Bedworth Borough Council",
     "Oadby and Wigston Council",
     "Oldham Council",
     "Oxford City Council",
@@ -2679,18 +2706,18 @@
     "Reading Council",
     "Redbridge Council",
     "Redcar & Cleveland",
-    "Redditch Borough Council",
     "Reigate & Banstead Borough Council",
     "Renfrewshire Council",
     "Rhondda Cynon Taf County Borough Council",
     "Rochdale Borough Council",
     "Rochford District Council",
+    "Rossendale Borough Council",
     "Rother District Council",
     "Rotherham",
     "Royal Borough Of Greenwich",
     "Rugby Borough Council",
     "Runnymede Borough Council",
-    "Rushcliffe Brough Council",
+    "Rushcliffe Borough Council",
     "Rushmoor Borough Council",
     "Salford City Council",
     "Sandwell Council",
@@ -2751,10 +2778,12 @@
     "Tewkesbury Borough Council",
     "Thanet District Council",
     "The Royal Borough of Kingston Council",
+    "Three Rivers District Council",
     "Thurrock",
     "Tonbridge and Malling Borough Council",
     "Torbay Council",
     "Torridge Council",
+    "Trafford Council",
     "Tunbridge Wells",
     "UK",
     "UK Bin Collection Schedule (UKBCD) project",
